@@ -1,0 +1,38 @@
+  
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>[your name]</title>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <div class="card" id="businessCard">
+      <div class="card-inner">
+        <div class="card-face card-front">
+          <p>UX Designer</p>
+          <h1>Rebecca Kim</h1>
+          <p>Design @ Georgia Tech</p>
+        </div>
+        <div class="card-face card-back">
+          <h2>Contact</h2>
+          <p>ahinrebecca@email.com</p>
+          <p>000-000-0000</p>
+          <p>kimrebecca.com</p>
+        </div>
+      </div>
+    </div>
+  <footer>
+    <script>
+      const card = document.getElementById('businessCard');
+      card?.addEventListener('click', () => {
+        card.classList.toggle('is-flipped');
+      });
+    </script>
+  </footer>
+</body>
+
+</html>
